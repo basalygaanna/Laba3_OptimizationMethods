@@ -1,0 +1,11 @@
+check,value
+binary,True
+at_least_one_closed,True
+budget,True
+demand_balance,True
+capacity,True
+nonnegative,True
+eligible_routes,True
+closed_destination_link,True
+objective_recalculated,253.80000000000052
+all_constraints_pass,True

@@ -1,0 +1,4 @@
+points,lp_objective,milp_objective,integrality_gap_percent,lp_time_sec,milp_time_sec,milp_status
+10,698.4656,698.4656,0.0,0.0032401999924331903,0.0021954000112600625,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+20,102.9995999999999,102.99960000000037,4.553009968986912e-13,0.011897899967152625,0.005769200040958822,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+40,0.0,0.0,0.0,0.10315959999570623,0.04798599996138364,Optimization terminated successfully. (HiGHS Status 7: Optimal)

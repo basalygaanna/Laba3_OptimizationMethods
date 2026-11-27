@@ -1,0 +1,2 @@
+heuristic_status,heuristic_objective,milp_objective,objective_gap_percent,heuristic_time_sec,milp_time_sec,closed_ids
+greedy feasible,253.8,253.80000000000052,-2.0157240730782942e-13,0.03058459999738261,0.013162099989131093,[4]

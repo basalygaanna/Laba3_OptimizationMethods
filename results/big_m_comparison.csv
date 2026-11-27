@@ -1,0 +1,2 @@
+tight_M_time_sec,large_M_time_sec,tight_M_objective,large_M_objective,large_M_status,large_M_value
+0.013162099989131093,0.0024706999538466334,253.80000000000052,253.80000000000052,Optimization terminated successfully. (HiGHS Status 7: Optimal),1000000

@@ -1,0 +1,271 @@
+{
+  "variant": 18,
+  "N": 1,
+  "Q": 2,
+  "Y": 26,
+  "seed": 10201,
+  "budget": 470,
+  "stores": [
+    {
+      "id": 1,
+      "demand": 118,
+      "revenue_per_unit": 10.8,
+      "capacity": 125,
+      "closure_cost": 116
+    },
+    {
+      "id": 2,
+      "demand": 104,
+      "revenue_per_unit": 9.7,
+      "capacity": 112,
+      "closure_cost": 98
+    },
+    {
+      "id": 3,
+      "demand": 132,
+      "revenue_per_unit": 11.2,
+      "capacity": 137,
+      "closure_cost": 124
+    },
+    {
+      "id": 4,
+      "demand": 96,
+      "revenue_per_unit": 10.1,
+      "capacity": 104,
+      "closure_cost": 91
+    },
+    {
+      "id": 5,
+      "demand": 121,
+      "revenue_per_unit": 12.0,
+      "capacity": 126,
+      "closure_cost": 119
+    },
+    {
+      "id": 6,
+      "demand": 110,
+      "revenue_per_unit": 9.4,
+      "capacity": 117,
+      "closure_cost": 105
+    },
+    {
+      "id": 7,
+      "demand": 127,
+      "revenue_per_unit": 11.5,
+      "capacity": 132,
+      "closure_cost": 122
+    },
+    {
+      "id": 8,
+      "demand": 99,
+      "revenue_per_unit": 10.4,
+      "capacity": 106,
+      "closure_cost": 94
+    },
+    {
+      "id": 9,
+      "demand": 115,
+      "revenue_per_unit": 11.0,
+      "capacity": 121,
+      "closure_cost": 110
+    },
+    {
+      "id": 10,
+      "demand": 106,
+      "revenue_per_unit": 9.9,
+      "capacity": 113,
+      "closure_cost": 101
+    },
+    {
+      "id": 11,
+      "demand": 124,
+      "revenue_per_unit": 11.7,
+      "capacity": 129,
+      "closure_cost": 117
+    },
+    {
+      "id": 12,
+      "demand": 101,
+      "revenue_per_unit": 10.2,
+      "capacity": 108,
+      "closure_cost": 96
+    }
+  ],
+  "eligible": [
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  ],
+  "units": {
+    "demand": "условные единицы спроса",
+    "capacity": "условные единицы спроса",
+    "revenue_per_unit": "денежные единицы на единицу спроса",
+    "closure_cost": "денежные единицы",
+    "budget": "денежные единицы"
+  }
+}

@@ -1,0 +1,7 @@
+HiGHS — отчет о решении MILP
+Status: 0
+Message: Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Objective: 253.80000000000052
+Dual bound: 253.80000000000052
+MIP gap: 0.0
+Branch-and-bound nodes: 1
